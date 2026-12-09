@@ -52,7 +52,7 @@ doc.save(DEST)
 print(f"Template criado: {DEST} ({DEST.stat().st_size} bytes)")
 
 # Verificacao: docxtpl reconhece as tags e renderiza?
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 import io
 
 t = DocxTemplate(str(DEST))

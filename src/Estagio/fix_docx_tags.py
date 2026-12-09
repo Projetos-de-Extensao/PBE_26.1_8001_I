@@ -57,7 +57,7 @@ tmp.replace(DOCX)
 print(f"\n{DOCX.name} reescrito.")
 
 # Verificacao: o docxtpl consegue renderizar?
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 doc = DocxTemplate(str(DOCX))
 varnames = doc.get_undeclared_template_variables()
