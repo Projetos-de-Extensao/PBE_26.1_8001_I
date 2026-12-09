@@ -35,7 +35,7 @@ from rest_framework import status
 from rest_framework.permissions import AllowAny
 from rest_framework_simplejwt.tokens import RefreshToken
 from django.contrib.auth import get_user_model
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from docx2pdf import convert
 import io
 import os
